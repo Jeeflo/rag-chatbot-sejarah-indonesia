@@ -1,0 +1,23 @@
+# Knowledge Base — Sejarah Kemerdekaan Indonesia
+# File ini bisa diedit untuk memperbarui knowledge base chatbot
+
+## penjajahan_belanda
+Penjajahan Belanda di Indonesia berlangsung selama lebih dari 350 tahun. Belanda pertama kali datang
+ke Nusantara pada tahun 1596 melalui ekspedisi Cornelis de Houtman. Pada tahun 1602, didirikan VOC
+(Vereenigde Oostindische Compagnie) yang mendapat monopoli perdagangan rempah-rempah. VOC menerapkan
+sistem tanam paksa (cultuurstelsel) yang mewajibkan rakyat menyerahkan 1/5 tanah atau bekerja 60 hari
+setahun untuk pemerintah kolonial.
+
+## pendudukan_jepang
+Jepang masuk ke Indonesia pada Maret 1942 setelah mengalahkan Belanda dalam Perang Pasifik.
+Pendudukan Jepang berlangsung dari 1942 hingga 1945. Jepang membentuk BPUPKI pada 1 Maret 1945
+yang menghasilkan Pancasila dan Rancangan UUD. Jepang menyerah kepada Sekutu pada 15 Agustus 1945.
+
+## proklamasi_kemerdekaan
+Proklamasi Kemerdekaan Indonesia dibacakan pada 17 Agustus 1945 pukul 10.00 WIB oleh Ir. Soekarno
+didampingi Drs. Mohammad Hatta di Jalan Pegangsaan Timur No. 56, Jakarta.
+
+## mempertahankan_kemerdekaan
+Setelah proklamasi, Indonesia berjuang melawan NICA dan Belanda. Pertempuran besar meliputi
+Pertempuran Surabaya (10 November 1945), Agresi Militer I dan II, hingga Konferensi Meja Bundar
+yang menghasilkan pengakuan kedaulatan pada 27 Desember 1949.

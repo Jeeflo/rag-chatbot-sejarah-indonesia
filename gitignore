@@ -1,0 +1,21 @@
+# API Keys — jangan pernah di-upload ke GitHub!
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ChromaDB local storage
+chroma_db/
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
